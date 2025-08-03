@@ -1,0 +1,32 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <mask id="gearMask">
+      <rect width="200" height="200" fill="white"/>
+      <circle cx="100" cy="100" r="20" fill="black"/>
+    </mask>
+  </defs>
+  <g transform="rotate(30, 100, 100)">
+    <g id="benzene-ring" transform="translate(100, 100)">
+      <polygon points="86.6 0, 43.3 75, -43.3 75, -86.6 0, -43.3 -75, 43.3 -75"
+               fill="none" stroke="gray" stroke-width="4"/>
+      <line x1="-35" y1="68" x2="35" y2="68" stroke="cyan" stroke-width="4"/>
+      <line x1="41.39" y1="-64.31" x2="76.39" y2="-3.69" stroke="lime" stroke-width="4"/>
+      <line x1="-76.39" y1="-3.69" x2="-41.39" y2="-64.31" stroke="red" stroke-width="4"/>
+    </g>
+    <g id="gear" mask="url(#gearMask)">
+      <g transform="translate(100, 100)">
+        <g transform="rotate(37.5, 0, 0)">
+          <circle cx="0" cy="0" r="40" fill="lightgray"/>
+          <rect x="-45" y="-5" width="10" height="10" transform="rotate(0)" fill="lightgray"/>
+          <rect x="-45" y="-5" width="10" height="10" transform="rotate(45)" fill="lightgray"/>
+          <rect x="-45" y="-5" width="10" height="10" transform="rotate(90)" fill="lightgray"/>
+          <rect x="-45" y="-5" width="10" height="10" transform="rotate(135)" fill="lightgray"/>
+          <rect x="-45" y="-5" width="10" height="10" transform="rotate(180)" fill="lightgray"/>
+          <rect x="-45" y="-5" width="10" height="10" transform="rotate(225)" fill="lightgray"/>
+          <rect x="-45" y="-5" width="10" height="10" transform="rotate(270)" fill="lightgray"/>
+          <rect x="-45" y="-5" width="10" height="10" transform="rotate(315)" fill="lightgray"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
